@@ -1,0 +1,6 @@
+-------------------------------------------
+Required Packages
+-------------------------------------------
+
+os: https://docs.python.org/3/library/os.html
+dotenv: https://pypi.org/project/python-dotenv/
